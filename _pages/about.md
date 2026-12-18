@@ -48,6 +48,7 @@ My name is **Zezhong Jin**, and I am currently a Ph.D. student in the Department
 
 # 🔥 News
 
+- *2026*: We released **[LIVoice-Simul](https://arxiv.org/pdf/2612.26159)**, a family of streaming models for simultaneous speech-to-speech translation.
 - *2026*: Two papers were accepted by **ACM Multimedia Asia 2026**. See you in Hanoi!
 - *2026*: Tutorial speaker for **Speech Large Language Models: Architectures, Efficient Adaptation, and Applications** at ICME 2026.
 - *2026*: Two papers were accepted by **INTERSPEECH 2026**. See you in Australia!
@@ -61,6 +62,10 @@ My name is **Zezhong Jin**, and I am currently a Ph.D. student in the Department
 # 📝 Publications
 
 <ul class="pub-list">
+<li><span class="pub-badge">arXiv 2026</span><a href="https://arxiv.org/pdf/2612.26159">LIVoice-Simul Technical Report</a>, H. Guo, W. Liu, Z. Song, H. Li, Y. Zhou, Z. Li, <strong>Zezhong Jin</strong>, Z. Wang, J. Li, A. Hao, J. Yang, Z. Wang, B. Di, Z. Yu, X. Yang, S. Yang, X. Lei, Y. Song, Y. Huang, J. Huang, H. Situ, H. Fu, L. Wang, R. Wang, and Z. Zhao.
+  <a href="https://github.com/Tencent/LIVoice-Simul"><img src="https://img.shields.io/github/stars/Tencent/LIVoice-Simul?style=social&amp;label=Code+Stars" alt="LIVoice-Simul code and stars on GitHub" style="vertical-align: middle;" /></a>
+</li>
+
 <li><span class="pub-badge">EMNLP 2025</span><a href="https://scholar.google.com/scholar?q=TrInk%3A+Ink+Generation+with+Transformer+Network">TrInk: Ink Generation with Transformer Network</a>, <strong>Zezhong Jin</strong>, S. Desai, X. Chen, B. Fang, Z. Huang, Z. Li, C.-X. Gan, X. Tu, M.-W. Mak, Y. Lu, and S. Liu.</li>
 
 <li><span class="pub-badge">TASLP</span><a href="https://scholar.google.com/scholar?q=Uncertainty-Aware+Multi-Head+Multi-Mode+Knowledge+Distillation+for+Self-Supervised+Speaker+Verification">Uncertainty-Aware Multi-Head Multi-Mode Knowledge Distillation for Self-Supervised Speaker Verification</a>, <strong>Zezhong Jin</strong>, Y. Tu, Z. Li, M.-W. Mak, and K.-A. Lee.</li>
